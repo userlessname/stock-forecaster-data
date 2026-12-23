@@ -1,1 +1,1 @@
-[{"ticker":"ADP","name":"Automatic Data Processing, Inc.","last_price":312.760009765625,"signal":"Buy","confidence":"40%"},{"ticker":"ADSK","name":"Autodesk, Inc.","last_price":215.86000061035156,"signal":"Buy","confidence":"40%"}]
+[{"ticker":"ADP","name":"Automatic Data Processing, Inc.","last_price":312.5,"signal":"Buy","confidence":"44%"},{"ticker":"ADSK","name":"Autodesk, Inc.","last_price":215.8000030517578,"signal":"Buy","confidence":"42%"},{"ticker":"CPRT","name":"Copart, Inc.","last_price":33.83000183105469,"signal":"Buy","confidence":"42%"}]
